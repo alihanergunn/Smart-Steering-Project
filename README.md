@@ -1,6 +1,7 @@
 # Akıllı Direksiyon Geliştirme Projesi
 
 YTÜ Proje Fuarı kapsamında sunulan akıllı direksiyon geliştirme çalışması. Bu depo, projenin raporunu portföy amacıyla barındırır.
+![Uploading image.png…]()
 
 ## Proje raporu
 
