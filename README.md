@@ -10,4 +10,5 @@ YTÜ Proje Fuarı kapsamında sunulan akıllı direksiyon geliştirme çalışma
 - [Akıllı Direksiyon Geliştirme Projesi — YTÜ Proje Fuarı (PDF)](report/Akilli-Direksiyon-Gelistirme-Projesi-YTU-Proje-Fuari.pdf)
 
 Teknik yöntem, tasarım ayrıntıları ve proje kapsamı için rapora bakınız.
+
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/b0fa8861-6b34-4078-8c2d-6f0f5f7e51bb" />
