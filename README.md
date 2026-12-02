@@ -1,27 +1,17 @@
-# Akıllı Direksiyon Geliştirme Projesi
 
-YTÜ Proje Fuarı kapsamında sunulan akıllı direksiyon geliştirme çalışması. Bu depo, projenin raporunu portföy amacıyla barındırır.
-<img width="677" height="461" alt="image" src="https://github.com/user-attachments/assets/b58ff951-91d9-4d08-90e3-fb76b1d52fb6" />
-
-
-
-
-## Proje raporu
-
-- [Akıllı Direksiyon Geliştirme Projesi — YTÜ Proje Fuarı (PDF)](report/Akilli-Direksiyon-Gelistirme-Projesi-YTU-Proje-Fuari.pdf)
-
-Teknik yöntem, tasarım ayrıntıları ve proje kapsamı için rapora bakınız.
-
-<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/b0fa8861-6b34-4078-8c2d-6f0f5f7e51bb" />
 # **Akıllı Direksiyon Simidi: İleri Sürüş Destek Sistemleri için**
 
 Yıldız Teknik Üniversitesi, Elektrik-Elektronik Fakültesi **Çok Disiplinli Tasarım Projesi** kapsamında geliştirilmiştir (Sonuç Raporu: 22.01.2025).
+
+<img width="677" height="461" alt="image" src="https://github.com/user-attachments/assets/b58ff951-91d9-4d08-90e3-fb76b1d52fb6" />
 
 ## **Özet**
 
 Bu proje, sürüş güvenliğini artırmak amacıyla tasarlanmış akıllı bir direksiyon simidi sistemidir. Direksiyon üzerine yerleştirilen sensörler sayesinde sürücünün direksiyonu **kavrama açısı ve konumu** ile **nabız** ve **vücut sıcaklığı** verileri gerçek zamanlı olarak okunur. Yanlış tutuş pozisyonu, tek elle kullanım veya normal aralığın dışında sağlık verisi tespit edildiğinde sistem sürücüye **görsel ve işitsel geri bildirim** verir.
 
 Sistem, mevcut araçlardaki ileri sürüş destek sistemlerine (ADAS) entegre edilebilecek şekilde, uygun maliyetli, kolay temin edilebilir ve seri üretime elverişli bileşenlerle tasarlanmıştır.
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/b0fa8861-6b34-4078-8c2d-6f0f5f7e51bb" />
 
 ## **Projenin Amacı**
 
@@ -66,3 +56,9 @@ Sensörler ──► Arduino Mega 2560 ──USB──► Bilgisayar
 3. Sensörler Arduino Mega 2560'a bağlanarak veri toplama yazılımı hazırlandı.
 4. PostgreSQL veri tabanı ve FastAPI backend servisi oluşturuldu.
 5. PyQt5 ile gerçek zamanlı
+
+## Proje raporu
+
+- [Akıllı Direksiyon Geliştirme Projesi — YTÜ Proje Fuarı (PDF)](report/Akilli-Direksiyon-Gelistirme-Projesi-YTU-Proje-Fuari.pdf)
+
+Teknik yöntem, tasarım ayrıntıları ve proje kapsamı için rapora bakınız.
