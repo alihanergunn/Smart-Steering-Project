@@ -1,7 +1,7 @@
 
 # **Akıllı Direksiyon Simidi: İleri Sürüş Destek Sistemleri için**
 
-Yıldız Teknik Üniversitesi, Elektrik-Elektronik Fakültesi **Çok Disiplinli Tasarım Projesi** kapsamında geliştirilmiştir (Sonuç Raporu: 22.01.2025).
+Yıldız Teknik Üniversitesi, Elektrik-Elektronik Fakültesi **Çok Disiplinli Tasarım Projesi** kapsamında geliştirilip proje fuarında sergilenmiştir (Sonuç Raporu: 22.01.2025).
 
 <img width="677" height="461" alt="image" src="https://github.com/user-attachments/assets/b58ff951-91d9-4d08-90e3-fb76b1d52fb6" />
 
