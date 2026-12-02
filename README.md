@@ -58,6 +58,14 @@ Sensörler ──► Arduino Mega 2560 ──USB──► Bilgisayar
 5. PyQt5 ile gerçek zamanlı görselleştirme ve görsel/işitsel uyarı arayüzü geliştirildi.
 6. Sistem entegre edilerek farklı tutuş pozisyonları ve fiziksel değerlerle test ve kalibrasyon yapıldı.
 
+## **Görevlerim**
+
+1. Proje başlangıç aşamasında projenin kapsamını belirledim: hangi sensörlerin kullanılacağına ve hangi verilerin (tutuş konumu, nabız, sıcaklık) ölçüleceğine karar verdim.
+2. Diğer ekiplerin Arduino kartını ve sensör modellerini belirlemesinin ardından, ilgili gerilim sınırlarını aşmayacak şekilde batarya seçimini yaptım (Arduino Mega 2560 için önerilen giriş gerilimi 7-12V).
+3. Sensörler ile Arduino arasındaki bağlantıları jumper kablolarla sağladım.
+4. Yazılım ekibi çalışmalarını tamamladıktan sonra tüm ekipmanların direksiyon üzerine montajını ve düzenlemesini yaptım.
+5. Projenin sonuç raporunu hazırladım.
+
 ## **Sonuçlar**
 Direksiyon 12 bölgeye ayrılmış olup arayüzde tutulan bölgeler yeşil ile gösterilir.
 Arayüzde anlık kalp atışı (BPM), sıcaklık ve tutuş açısı bilgileri görüntülenir.
