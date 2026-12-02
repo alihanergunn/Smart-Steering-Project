@@ -55,7 +55,22 @@ Sensörler ──► Arduino Mega 2560 ──USB──► Bilgisayar
 2. Hazır bir direksiyon simidi üzerine dokunma, nabız ve sıcaklık sensörleri yerleştirildi.
 3. Sensörler Arduino Mega 2560'a bağlanarak veri toplama yazılımı hazırlandı.
 4. PostgreSQL veri tabanı ve FastAPI backend servisi oluşturuldu.
-5. PyQt5 ile gerçek zamanlı
+5. PyQt5 ile gerçek zamanlı görselleştirme ve görsel/işitsel uyarı arayüzü geliştirildi.
+6. Sistem entegre edilerek farklı tutuş pozisyonları ve fiziksel değerlerle test ve kalibrasyon yapıldı.
+
+## **Sonuçlar**
+Direksiyon 12 bölgeye ayrılmış olup arayüzde tutulan bölgeler yeşil ile gösterilir.
+Arayüzde anlık kalp atışı (BPM), sıcaklık ve tutuş açısı bilgileri görüntülenir.
+Sistem, sürücünün dikkatini dağıtmayacak şekilde tasarlanmıştır.
+Kullanılan bileşenler uygun maliyetli, kolay bulunabilir ve geri dönüşüme uygundur; bu nedenle tasarım seri üretime elverişlidir.
+Sürücü sağlık verilerinin gizliliği ve etik kullanımı tasarım ilkeleri arasındadır.
+Kullanılan Teknolojiler
+
+Arduino · C/C++ · Python · FastAPI · PostgreSQL · PyQt5
+
+# **Notlar**
+
+Proje kapsamında başlangıçta GSR (galvanik deri tepkisi) sensörü de planlanmış, ancak nihai prototipte dokunma, nabız ve sıcaklık sensörleri kullanılmıştır.
 
 ## Proje raporu
 
